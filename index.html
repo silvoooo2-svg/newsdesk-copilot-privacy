@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NewsDesk Copilot V3 개인정보처리방침</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #111827;
+      --muted: #4b5563;
+      --line: #e5e7eb;
+      --panel: #f8fafc;
+      --brand: #0f172a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
+      line-height: 1.68;
+    }
+
+    main {
+      width: min(860px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 56px 0 72px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 28px;
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      color: var(--brand);
+      font-size: 32px;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 34px 0 12px;
+      color: var(--brand);
+      font-size: 20px;
+      line-height: 1.35;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 8px 0 16px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin: 5px 0;
+    }
+
+    .summary {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px 20px;
+      margin-top: 20px;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 42px;
+      border-top: 1px solid var(--line);
+      padding-top: 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>NewsDesk Copilot V3 개인정보처리방침</h1>
+      <p class="muted">시행일: 2026년 6월 21일</p>
+      <div class="summary">
+        <p>NewsDesk Copilot V3는 한국경제신문 내부 CMS에서 사용자가 선택하거나 붙여넣은 기사 본문을 바탕으로 기사 제목 후보, 문패, 부제 및 지면 요소용 시각 자료를 생성하는 편집 보조 확장 프로그램입니다.</p>
+        <p>이 확장 프로그램은 광고, 추적, 사용자 데이터 판매를 하지 않습니다.</p>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. 처리하는 정보</h2>
+      <p>NewsDesk Copilot V3는 기능 제공을 위해 다음 정보를 사용자의 브라우저 안에서 처리할 수 있습니다.</p>
+      <ul>
+        <li>사용자가 입력한 OpenAI API Key 및 Gemini API Key</li>
+        <li>사용자가 선택하거나 직접 붙여넣은 기사 본문</li>
+        <li>확장 프로그램 설정값 및 사이드패널 상태</li>
+      </ul>
+      <p>확장 프로그램은 사용자의 전체 웹 탐색 기록, 위치 정보, 결제 정보, 건강 정보 또는 개인 커뮤니케이션 내용을 수집하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2>2. 정보 사용 목적</h2>
+      <p>처리되는 정보는 다음 목적에 한정해 사용됩니다.</p>
+      <ul>
+        <li>기사 제목 후보, 문패, 부제 생성</li>
+        <li>지면 요소용 그래프, 표, 차트 이미지 생성 및 다운로드</li>
+        <li>사용자가 입력한 API 키와 환경설정 저장</li>
+        <li>사용자가 현재 선택한 CMS 기사 본문을 사이드패널로 가져오기</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. 저장 방식</h2>
+      <p>API 키와 설정값은 사용자의 브라우저 로컬 저장소에 저장됩니다. 개발자 서버로 별도 전송하거나 저장하지 않습니다.</p>
+      <p>사용자는 확장 프로그램의 API 키 삭제 버튼 또는 브라우저 확장 프로그램 삭제를 통해 저장된 값을 삭제할 수 있습니다.</p>
+    </section>
+
+    <section>
+      <h2>4. 제3자 서비스 전송</h2>
+      <p>사용자가 제목 생성 기능을 실행하는 경우, 선택하거나 붙여넣은 기사 본문이 OpenAI API로 전송될 수 있습니다. Gemini 보정 기능을 사용하는 경우 Gemini API로 전송될 수 있습니다.</p>
+      <p>이 전송은 사용자가 요청한 제목 생성 또는 보정 기능을 수행하기 위한 목적에 한정됩니다.</p>
+    </section>
+
+    <section>
+      <h2>5. 판매, 광고 및 추적 금지</h2>
+      <p>NewsDesk Copilot V3는 사용자 데이터를 판매하지 않습니다. 또한 사용자 데이터를 광고, 사용자 추적, 신용도 판단 또는 대출 심사 목적으로 사용하지 않습니다.</p>
+    </section>
+
+    <section>
+      <h2>6. 데이터 보관 및 삭제</h2>
+      <p>확장 프로그램은 생성 결과를 개발자 서버에 저장하지 않습니다. 사용자의 브라우저에 저장된 API 키와 설정값은 사용자가 삭제할 수 있습니다.</p>
+      <ul>
+        <li>확장 프로그램 사이드패널의 API 키 삭제 버튼 사용</li>
+        <li>브라우저 확장 프로그램 삭제</li>
+        <li>브라우저 저장 데이터 삭제</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. 권한 사용</h2>
+      <p>확장 프로그램은 한국경제신문 CMS 및 한경 도메인에서 사용자가 선택한 기사 본문을 가져오고, 사이드패널 UI를 제공하며, 사용자가 요청한 경우 OpenAI API에 생성 요청을 보내기 위해 필요한 최소 권한만 사용합니다.</p>
+    </section>
+
+    <section>
+      <h2>8. 문의</h2>
+      <p>개인정보처리방침 관련 문의는 Chrome Web Store에 표시된 개발자 연락처를 통해 접수할 수 있습니다.</p>
+    </section>
+
+    <footer>
+      <p>NewsDesk Copilot V3 Privacy Policy</p>
+    </footer>
+  </main>
+</body>
+</html>
